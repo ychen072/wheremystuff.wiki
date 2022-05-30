@@ -7,4 +7,4 @@ blah blah blah
 --- | ---
 | text1 | text2 |
 
-![image]()
+![text for explanation](https://github.com/ychen072/wheremystuff/blob/main/example%20img.png)
